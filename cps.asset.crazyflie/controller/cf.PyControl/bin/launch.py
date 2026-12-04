@@ -14,8 +14,8 @@ import time
 CF = Path(__file__).resolve().parents[1]
 REPO = CF.parents[1]
 STACK = REPO / "simulation/ds-crazyflies-ext/simulation.ds-crazyflies"
-CONTAINER = "ds-crazyflies-dev"
-OWNER = "cps.asset.crazyflie.webots3"
+CONTAINER = "fedt-crazyflies-dev"
+OWNER = "fedt-bigrid-uas.webots"
 
 
 class Processes:
@@ -131,7 +131,7 @@ def inspect(docker):
     if result.returncode:
         return None
     info = json.loads(result.stdout)[0]
-    if info["Config"].get("Labels", {}).get("io.cps.crazyflie.stack") != OWNER:
+    if info["Config"].get("Labels", {}).get("io.fedt.stack") != OWNER:
         raise RuntimeError(f"{CONTAINER} belongs to a different environment; refusing to replace it")
     return info
 
