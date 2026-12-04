@@ -23,6 +23,7 @@ services:
       - ../config.json:/ds/ds-crazyflies/config.json:ro
       - ../../crazyflie.wbt:/ds/crazywebotsworld/worlds/crazyflie.wbt:rw
       - ../.runtime:/ds/ds-crazyflies/.runtime:rw
+      - /tmp/.X11-unix:/host-x11:ro
     working_dir: /ds/ds-crazyflies
     command: [python3, tools/runtime.py]
     healthcheck:
