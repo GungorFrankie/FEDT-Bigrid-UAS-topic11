@@ -19,12 +19,13 @@ WorldInfo {
     "Bitcraze's Crazyflie drone."
     "This simulation allows you to pilot the drone with your keyboard."
   ]
-  title "Crazyflie campus (world v3)"
+  title "Crazyflie"
 }
 Viewpoint {
-  orientation -0.4698 0.4698 0.7474 1.8579
-  position 0 -2.4 5.6
-  fieldOfView 1.2
+  orientation -0.2 1 0.5 0.5
+  position -1.5 -0.5 1.8
+  fieldOfView 2
+  follow "Crazyflie"
 }
 TexturedBackground {
     texture "noon_cloudy_countryside"
@@ -49,177 +50,42 @@ Halle {
 HalleTraversen {
 }
 
-
-# ---- world v3 (Topic 11): drones in a rectangle of 2 rows x 4 columns; positions match pipeline/world_v3.json
-
 Crazyflie {
   id 231
-  translation -0.9 0.9 0.15
+  translation 0.5 1.0 0.15
 }
 
 Crazyflie {
   id 232
-  translation -0.3 0.9 0.15
+  translation -0.5 1.0 0.15
 }
 
 Crazyflie {
   id 233
-  translation 0.3 0.9 0.15
+  translation -1.0 0.5 0.15
 }
 
 Crazyflie {
   id 234
-  translation 0.9 0.9 0.15
+  translation -1.0 -0.5 0.15
 }
 
 Crazyflie {
   id 235
-  translation -0.9 0 0.15
+  translation -0.5 -1.0 0.15
 }
 
 Crazyflie {
   id 236
-  translation -0.3 0 0.15
+  translation 0.5 -1.0 0.15
 }
 
 Crazyflie {
   id 237
-  translation 0.3 0 0.15
+  translation 1.0 -0.5 0.15
 }
 
 Crazyflie {
   id 238
-  translation 0.9 0 0.15
-}
-
-# ---- buildings: obstacles with collision geometry (pipeline/world_v3.json, 'buildings')
-
-Solid {
-  translation 0 -1 0.65
-  name "building_main_hospital"
-  children [
-    Shape {
-      appearance PBRAppearance {
-        baseColor 0.85 0.85 0.8
-        roughness 1
-        metalness 0
-      }
-      geometry DEF BOX_MAIN_HOSPITAL Box {
-        size 0.6 0.35 1.3
-      }
-    }
-  ]
-  boundingObject USE BOX_MAIN_HOSPITAL
-}
-
-Solid {
-  translation 0.95 1.65 0.55
-  name "building_pharmacy_building"
-  children [
-    Shape {
-      appearance PBRAppearance {
-        baseColor 0.6 0.8 0.65
-        roughness 1
-        metalness 0
-      }
-      geometry DEF BOX_PHARMACY_BUILDING Box {
-        size 0.3 0.3 1.1
-      }
-    }
-  ]
-  boundingObject USE BOX_PHARMACY_BUILDING
-}
-
-Solid {
-  translation -1.1 -0.75 0.45
-  name "building_laboratory_building"
-  children [
-    Shape {
-      appearance PBRAppearance {
-        baseColor 0.7 0.75 0.9
-        roughness 1
-        metalness 0
-      }
-      geometry DEF BOX_LABORATORY_BUILDING Box {
-        size 0.3 0.3 0.9
-      }
-    }
-  ]
-  boundingObject USE BOX_LABORATORY_BUILDING
-}
-
-Solid {
-  translation 1 -1.05 0.35
-  name "building_emergency_building"
-  children [
-    Shape {
-      appearance PBRAppearance {
-        baseColor 0.9 0.6 0.55
-        roughness 1
-        metalness 0
-      }
-      geometry DEF BOX_EMERGENCY_BUILDING Box {
-        size 0.35 0.3 0.7
-      }
-    }
-  ]
-  boundingObject USE BOX_EMERGENCY_BUILDING
-}
-
-# ---- inspection objects (obstacles in the planner, so also solid here)
-
-Solid {
-  translation -1.5 1.5 0.15
-  name "object_solar_roof"
-  children [
-    Shape {
-      appearance PBRAppearance {
-        baseColor 0.15 0.25 0.5
-        roughness 1
-        metalness 0
-      }
-      geometry DEF GEOM_SOLAR_ROOF Box {
-        size 0.6 0.4 0.3
-      }
-    }
-  ]
-  boundingObject USE GEOM_SOLAR_ROOF
-}
-
-Solid {
-  translation 0 1.5 0.5
-  name "object_antenna_mast"
-  children [
-    Shape {
-      appearance PBRAppearance {
-        baseColor 0.6 0.6 0.6
-        roughness 1
-        metalness 0
-      }
-      geometry DEF GEOM_ANTENNA_MAST Cylinder {
-        height 1
-        radius 0.05
-      }
-    }
-  ]
-  boundingObject USE GEOM_ANTENNA_MAST
-}
-
-Solid {
-  translation -1.6 0 0.25
-  name "object_water_tank"
-  children [
-    Shape {
-      appearance PBRAppearance {
-        baseColor 0.75 0.8 0.85
-        roughness 1
-        metalness 0
-      }
-      geometry DEF GEOM_WATER_TANK Cylinder {
-        height 0.5
-        radius 0.15
-      }
-    }
-  ]
-  boundingObject USE GEOM_WATER_TANK
+  translation 1.0 0.5 0.15
 }
