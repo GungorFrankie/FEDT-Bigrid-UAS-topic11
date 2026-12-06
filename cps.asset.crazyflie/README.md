@@ -64,4 +64,13 @@ The editable world is
 The standalone simulator discovers IDs from this file. The bundled FEDT Java
 mission specifically expects the original eight IDs.
 
+`simulation/ds-crazyflies-ext/crazyflie_campus.wbt` is the Topic 11 campus
+scene (world v3): the same eight drones, each on its own helipad in one row at
+y = 0.9 m, plus four buildings and three inspection objects as solid obstacles.
+Its positions match `pipeline/world_v3.json` in the Topic 11 repository. To use
+it, stop the simulator, run
+`cp simulation/ds-crazyflies-ext/crazyflie_campus.wbt simulation/ds-crazyflies-ext/crazyflie.wbt`
+and start again; `git checkout simulation/ds-crazyflies-ext/crazyflie.wbt`
+restores the default world.
+
 `controller/cf.PyControl/src/` contains the three control modules.
