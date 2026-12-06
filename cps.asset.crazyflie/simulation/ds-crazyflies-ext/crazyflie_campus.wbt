@@ -19,7 +19,7 @@ WorldInfo {
     "Bitcraze's Crazyflie drone."
     "This simulation allows you to pilot the drone with your keyboard."
   ]
-  title "Crazyflie campus (world v2)"
+  title "Crazyflie campus (World 2)"
 }
 Viewpoint {
   orientation -0.4698 0.4698 0.7474 1.8579
@@ -50,7 +50,7 @@ HalleTraversen {
 }
 
 
-# ---- world v2 (Topic 11): drones in a rectangle of 2 rows x 4 columns; positions match pipeline/world_v2.json
+# ---- World 2 (Topic 11): drones in a rectangle of 2 rows x 4 columns; positions match pipeline/world_v2.json
 
 Crazyflie {
   id 231
